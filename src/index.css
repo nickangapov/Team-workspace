@@ -1,0 +1,178 @@
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(./assets/font/woff/Inter-Regular.woff) format('woff')
+       url(./assets/font/woff2/Inter-Regular.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter", sans-serif;
+  src: url(./assets/font/woff/Inter-Bold.woff) format('woff')
+       url(./assets/font/woff2/Inter-Bold.woff2) format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto", sans-serif;
+  src: url(./assets/font/woff/Roboto-Regular.woff) format('woff')
+       url(./assets/font/woff2/Roboto-Regular.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Roboto", sans-serif;
+  src: url(./assets/font/woff/Roboto-Bold.woff) format('woff')
+       url(./assets/font/woff2/Roboto-Bold.woff2) format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Monaco", monospace;
+  src: url(./assets/font/woff/Monaco.woff) format('woff')
+       url(./assets/font/woff2/Monaco.woff2) format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: ghostwhite;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+}
+
+h1 {
+  font-family: 'Inter', sans-serif;
+  text-align: center;
+  margin-bottom: 17px;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  font-size: 20px;
+}
+
+.logo {
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  color: black;
+}
+
+.menu_link {
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+  color: black;
+}
+
+.app_section:not(:first-of-type) {
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
+.project_list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.project_card {
+  display: flex;
+  flex-direction: column;
+  max-width: 240px;
+  background-color: #cacaca;
+  border-radius: 8px;
+  padding: 15px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.project_card h2 {
+  height: 58px;
+  font-size: 20px;
+}
+
+.project_card p {
+  flex-grow: 1;
+}
+
+.card_footer {
+  margin-top: auto;
+}
+
+.team_list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 200px));
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.team_kard {
+  padding: 15px;
+  background-color: #cacaca;
+  border-radius: 8px;
+}
+
+.team_kard h2 {
+  height: 58px;
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+#activity {
+  margin-bottom: 40px;
+}
+
+.activity_list {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  margin: 0 auto 0 auto;
+  max-width: 600px;
+  font-family: "Monaco", monospace;
+}
+
+.activity_kard {
+  padding-left: 10px;
+}
+
+.activity_kard p {
+  margin: 0;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+time {
+  font-size: 14px;
+}
